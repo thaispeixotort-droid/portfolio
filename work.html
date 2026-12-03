@@ -88,7 +88,7 @@ a:hover{color:#fff}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
 /* II · the collection — the same project cards as Home, in a two-column grid */
-.w-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-bottom:160px}
+.w-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-bottom:160px}
 .feat{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:16px;padding:16px;background:#0A0A0A;border:1px solid #262626;border-radius:14px}
 .feat-bg{position:absolute;inset:0;z-index:-1;background:#141414}
 .feat-bg img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(60px) saturate(1.15) brightness(.42);transform:scale(1.05)}
@@ -102,14 +102,14 @@ a:hover{color:#fff}
 .fs-bars span::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;animation:fb 16s linear infinite both;animation-delay:calc(var(--d) + var(--o, 0s))}
 @keyframes fb{0%{transform:scaleX(0)}25%{transform:scaleX(1)}25.01%,100%{transform:scaleX(0)}}
 .feat:hover .fs,.feat:hover .fs-bars span::after{animation-play-state:paused}
-.feat-panel{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:36px 36px 32px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(28px) saturate(1.3);backdrop-filter:blur(28px) saturate(1.3)}
-.feat-t{font-size:clamp(32px,3.4cqi,52px);line-height:.95;font-weight:300;font-stretch:125%;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
-.feat-sub{margin-top:14px;font-size:19px;line-height:1.3;font-weight:400;color:#fff}
-.feat-txt{margin-top:18px;font-size:17px;line-height:1.6;font-weight:300;color:#BDBDBD}
-.feat-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.feat-panel{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:28px 26px 26px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(28px) saturate(1.3);backdrop-filter:blur(28px) saturate(1.3)}
+.feat-t{font-size:clamp(26px,2.4cqi,36px);line-height:.95;font-weight:300;font-stretch:125%;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
+.feat-sub{margin-top:12px;font-size:16px;line-height:1.3;font-weight:400;color:#fff}
+.feat-txt{margin-top:14px;font-size:15px;line-height:1.6;font-weight:300;color:#BDBDBD}
+.feat-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
 .feat-tags li{font-size:10px;line-height:1;font-weight:400;font-stretch:112%;letter-spacing:.2em;text-transform:uppercase;color:#fff;padding:9px 12px;border-radius:4px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
 .feat-cta{display:inline-flex;align-items:center;gap:16px;min-height:48px;margin-top:auto;padding:0 20px;border-radius:8px;border:1px solid rgba(255,255,255,.4);color:#fff;transition:background .4s var(--e),color .4s var(--e),border-color .4s var(--e)}
-.feat-tags + .feat-cta{margin-top:32px}
+.feat-tags + .feat-cta{margin-top:26px}
 .feat-cta svg{transition:transform .4s var(--e)}
 .feat-cta:hover,.feat-cta:focus-visible{background:#fff;color:#000;border-color:#fff}
 .feat-cta:hover svg{transform:translateX(4px)}
@@ -168,6 +168,7 @@ a:hover{color:#fff}
 
 
 /* mobile menu */.mnav{display:inline-flex;position:static}.mnav > summary{list-style:none;cursor:pointer;position:relative;z-index:9}.mnav > summary::-webkit-details-marker{display:none}.mnav:not([open]) .mnav-p{display:none}.mnav .mx{display:none}.mnav[open] .mo{display:none}.mnav[open] .mx{display:inline}.mnav-p{position:absolute;z-index:8;top:76px;left:0;right:0;padding:8px 20px 32px;background:#000;border-bottom:1px solid #262626;box-shadow:0 40px 80px rgba(0,0,0,.6)}.mnav-p ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.mnav-p li{border-top:1px solid #262626}.mnav-p a{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:28px;line-height:1.1;font-weight:300;letter-spacing:-.01em;text-transform:none;color:#8C8C8C}.mnav-p a[aria-current]{color:#fff}.tp .nav:has(.mnav[open]){z-index:30}.nav .lnk.off{color:#8C8C8C}.nav .lnk.off:hover{color:#fff}/* /mobile menu */
+/* tp-logo */.wm:has(.tp-logo){display:inline-flex;align-items:center;gap:16px}.wm .tp-logo{display:block;flex:none;height:24px;width:auto}.wm .wm-t{display:block;white-space:nowrap}@container tp (max-width:767px){.wm:has(.tp-logo){gap:12px}.wm .tp-logo{height:21px}}/* /tp-logo */
 </style></template>
 <template data-body>
 <div class="tp">
@@ -178,7 +179,7 @@ a:hover{color:#fff}
       <a class="lnk" href="work.html" aria-current="page">Work</a>
       <a class="lnk off" href="about.html">About</a>
     </div>
-    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px">Thais Peixoto</a>
+    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></a>
     <div class="nav-r nv">
       <a class="lnk d-only off" href="contact.html">Contact</a>
       <details class="mnav"><summary class="nav-menu nv" aria-label="Open menu"><span class="mo">Menu</span><span class="mx">Close</span><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 2.5H19.5M0.5 9.5H19.5"></path></svg></summary><div class="mnav-p"><ul><li><a href="index.html">Home<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="work.html" aria-current="page">Work<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="about.html">About<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="contact.html">Contact<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li></ul></div></details>
@@ -191,7 +192,7 @@ a:hover{color:#fff}
   <h1 class="w-h"><span class="tl">Every project,</span><span class="tl" style="animation-delay: 140ms">one room</span><span class="tl" style="animation-delay: 280ms">at a time.</span></h1>
   <div class="w-side">
     <p class="bd">Branding, campaigns, social, motion and video. Each piece hangs with its client, its year and what I did on it.</p>
-    <p class="w-count"><span class="n">04</span><span class="mc">Projects on the walls</span></p>
+    <p class="w-count"><span class="n">06</span><span class="mc">Projects on the walls</span></p>
   </div>
 </header>
 
@@ -213,6 +214,20 @@ a:hover{color:#fff}
     </div>
   </li>
   <li class="feat" style="--o: -2.5s">
+    <div class="feat-bg" aria-hidden="true"><img src="assets/927e653b7d8a7095a3d5d391c1358a63.jpg" alt="" loading="lazy"></div>
+    <a class="feat-media" href="project-agua.html" tabindex="-1" aria-label="Studio Água, project photos">
+      <img class="fs" src="assets/927e653b7d8a7095a3d5d391c1358a63.jpg" alt="Florescer billboard on a sunlit wall: two models in blue and red embroidered dresses in a green field" loading="lazy" style="--d: 0s"><img class="fs" src="assets/6556c231e37382df09c6d671236b78f6.jpg" alt="Key visual: “allow yourself to bloom with Água” in a taupe serif on cream, ringed by collection photos" loading="lazy" style="--d: 4s"><img class="fs" src="assets/e2d144338ec95a99e0d55425a007ce04.jpg" alt="Collection opener: a black and white portrait with arms raised beside the florescer wordmark" loading="lazy" style="--d: 8s"><img class="fs" src="assets/1287d7e3c23826aadbb33e23bc4732de.jpg" alt="Lookbook spread for chapters 1 and 2, looks paired with product shots" loading="lazy" style="--d: 12s">
+      <span class="fs-bars" aria-hidden="true"><span style="--d: 0s"></span><span style="--d: 4s"></span><span style="--d: 8s"></span><span style="--d: 12s"></span></span>
+    </a>
+    <div class="feat-panel">
+      <h2 class="feat-t">Studio Água</h2>
+      <p class="feat-sub">Fashion collection, Brazil</p>
+      <p class="feat-txt">The key visual for Florescer, a collection about blooming, carried through campaign, social media, lookbook and out of home.</p>
+      <ul class="feat-tags" aria-label="Project type"><li>Key visual</li><li>Art direction</li><li>Social media</li></ul>
+      <a class="feat-cta nv" href="project-agua.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
+    </div>
+  </li>
+  <li class="feat" style="--o: -5.0s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/13acb3dea73bc286eaf6b3d9821690a2.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-lunar.html" tabindex="-1" aria-label="Lunar, project photos">
       <img class="fs" src="assets/13acb3dea73bc286eaf6b3d9821690a2.jpg" alt="Lunar key visual: a man in a green corduroy shirt on a white chair, a row of cream moons across the wall" loading="lazy" style="--d: 0s"><img class="fs" src="assets/2a8c957dc0751e30802190c0fac5a793.jpg" alt="Lunar campaign: a woman in a beige jacket skating down a concrete bowl" loading="lazy" style="--d: 4s"><img class="fs" src="assets/5b5eb615afe9b11b78f30d5717d3981b.jpg" alt="Lunar billboard on a white building: two women with skateboards under a blue sky" loading="lazy" style="--d: 8s"><img class="fs" src="assets/2f8da26b9214e1a0f88e30ca62c23a59.jpg" alt="Lunar campaign: two women in knit dresses on plaster steps" loading="lazy" style="--d: 12s">
@@ -226,7 +241,7 @@ a:hover{color:#fff}
       <a class="feat-cta nv" href="project-lunar.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
-  <li class="feat" style="--o: -5.0s">
+  <li class="feat" style="--o: -7.5s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/82340783351b9b3f9bfd27a38dcda8f8.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-savi.html" tabindex="-1" aria-label="Savi, project photos">
       <img class="fs" src="assets/2110fa521bb071cccb8112d9bcb912ef.jpg" alt="Savi key visual: three crew members in silhouette against a blinding stage light, “We help shape the story.”" loading="lazy" style="--d: 0s"><img class="fs" src="assets/82340783351b9b3f9bfd27a38dcda8f8.jpg" alt="Savi key visual: “We create stories that live beyond the screen” over bands of coral and midnight-blue light" loading="lazy" style="--d: 4s"><img class="fs" src="assets/bdee30098a0e832a9d183df53f91418c.jpg" alt="Savi billboard on a concrete wall: “Integration is invisible.”" loading="lazy" style="--d: 8s"><img class="fs" src="assets/fcd8dd2bb68cabfbebe2247f5b4cb95a.jpg" alt="Savi moodboard: sculpted letter S, stage-lit dinner, the logo on coral and the Watch typeface" loading="lazy" style="--d: 12s">
@@ -240,7 +255,7 @@ a:hover{color:#fff}
       <a class="feat-cta nv" href="project-savi.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
-  <li class="feat" style="--o: -7.5s">
+  <li class="feat" style="--o: -10.0s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/5d977b4b8af68067a8b549e3f1de12d8.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-ads.html" tabindex="-1" aria-label="Ads 2025, project photos">
       <img class="fs" src="assets/5e436e4c9bec82f4ae779196dc9fd7c1.jpg" alt="Superglamourous ads: Tangerine 16 Guanto loafers on a rug and suede loafers on a rock at sea" loading="lazy" style="--d: 0s"><img class="fs" src="assets/5d977b4b8af68067a8b549e3f1de12d8.jpg" alt="Blossom Essentials ads: a close-up portrait and the skincare range" loading="lazy" style="--d: 4s"><img class="fs" src="assets/a829c7b04c0487b04928337dbfbdbb87.jpg" alt="Sistaco ads: lavender nail elixir and ruby metallic nail powder" loading="lazy" style="--d: 8s"><img class="fs" src="assets/bab1c782752eb0d5206023df1774b3e7.jpg" alt="Autumn ads: the vitamin dispenser and a woman holding a capsule" loading="lazy" style="--d: 12s">
@@ -252,6 +267,20 @@ a:hover{color:#fff}
       <p class="feat-txt">Fashion, skincare, beauty and wellness ads, all made by hand while AI was still taking its first steps. Every one of them performed.</p>
       <ul class="feat-tags" aria-label="Project type"><li>Paid social</li><li>Art direction</li><li>Retouching</li><li>AI</li></ul>
       <a class="feat-cta nv" href="project-ads.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
+    </div>
+  </li>
+  <li class="feat" style="--o: -12.5s">
+    <div class="feat-bg" aria-hidden="true"><img src="assets/f9b3b56b336075313ed9a2dc87dae721.jpg" alt="" loading="lazy"></div>
+    <a class="feat-media" href="project-milros.html" tabindex="-1" aria-label="Milros, project photos">
+      <img class="fs" src="assets/f9b3b56b336075313ed9a2dc87dae721.jpg" alt="Milros pitch deck cover: Strategic Partnership Proposal beside a woman in profile wearing gold" loading="lazy" style="--d: 0s"><img class="fs" src="assets/0c931e629456e7b91f27a8604d5e3900.jpg" alt="Milros slide: why Milros is the ideal partner, beside a portrait with a large gold hoop" loading="lazy" style="--d: 4s"><img class="fs" src="assets/dc45797347f01c977fa0d3541ad0aa59.jpg" alt="Milros slide: customer experience in four numbered black cards" loading="lazy" style="--d: 8s"><img class="fs" src="assets/576020b5f0b5c5b709b11b4b3743d4da.jpg" alt="Milros slide: operations on black beside hands with gold rings on a beige blazer" loading="lazy" style="--d: 12s">
+      <span class="fs-bars" aria-hidden="true"><span style="--d: 0s"></span><span style="--d: 4s"></span><span style="--d: 8s"></span><span style="--d: 12s"></span></span>
+    </a>
+    <div class="feat-panel">
+      <h2 class="feat-t">Milros</h2>
+      <p class="feat-sub">Fine gold jewelry, Italy &amp; U.S.</p>
+      <p class="feat-txt">A partnership pitch deck for an Italian fine jewelry maker. Its layout system became the template for pitches across the agency.</p>
+      <ul class="feat-tags" aria-label="Project type"><li>Pitch deck</li><li>Presentation design</li><li>Art direction</li></ul>
+      <a class="feat-cta nv" href="project-milros.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
   </ul>
@@ -283,7 +312,7 @@ a:hover{color:#fff}
 </section>
 
 <footer class="foot g">
-  <p class="wm">Thais Peixoto</p>
+  <p class="wm"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></p>
   <p class="mc">São Paulo — Brazil</p>
   <p class="mc">© 2026</p>
 </footer>
@@ -366,7 +395,7 @@ a:hover{color:#fff}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
 /* II · the collection — the same project cards as Home, in a two-column grid */
-.w-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-bottom:160px}
+.w-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-bottom:160px}
 .feat{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:16px;padding:16px;background:#0A0A0A;border:1px solid #262626;border-radius:14px}
 .feat-bg{position:absolute;inset:0;z-index:-1;background:#141414}
 .feat-bg img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(60px) saturate(1.15) brightness(.42);transform:scale(1.05)}
@@ -380,14 +409,14 @@ a:hover{color:#fff}
 .fs-bars span::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;animation:fb 16s linear infinite both;animation-delay:calc(var(--d) + var(--o, 0s))}
 @keyframes fb{0%{transform:scaleX(0)}25%{transform:scaleX(1)}25.01%,100%{transform:scaleX(0)}}
 .feat:hover .fs,.feat:hover .fs-bars span::after{animation-play-state:paused}
-.feat-panel{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:36px 36px 32px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(28px) saturate(1.3);backdrop-filter:blur(28px) saturate(1.3)}
-.feat-t{font-size:clamp(32px,3.4cqi,52px);line-height:.95;font-weight:300;font-stretch:125%;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
-.feat-sub{margin-top:14px;font-size:19px;line-height:1.3;font-weight:400;color:#fff}
-.feat-txt{margin-top:18px;font-size:17px;line-height:1.6;font-weight:300;color:#BDBDBD}
-.feat-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.feat-panel{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:28px 26px 26px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(28px) saturate(1.3);backdrop-filter:blur(28px) saturate(1.3)}
+.feat-t{font-size:clamp(26px,2.4cqi,36px);line-height:.95;font-weight:300;font-stretch:125%;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
+.feat-sub{margin-top:12px;font-size:16px;line-height:1.3;font-weight:400;color:#fff}
+.feat-txt{margin-top:14px;font-size:15px;line-height:1.6;font-weight:300;color:#BDBDBD}
+.feat-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
 .feat-tags li{font-size:10px;line-height:1;font-weight:400;font-stretch:112%;letter-spacing:.2em;text-transform:uppercase;color:#fff;padding:9px 12px;border-radius:4px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
 .feat-cta{display:inline-flex;align-items:center;gap:16px;min-height:48px;margin-top:auto;padding:0 20px;border-radius:8px;border:1px solid rgba(255,255,255,.4);color:#fff;transition:background .4s var(--e),color .4s var(--e),border-color .4s var(--e)}
-.feat-tags + .feat-cta{margin-top:32px}
+.feat-tags + .feat-cta{margin-top:26px}
 .feat-cta svg{transition:transform .4s var(--e)}
 .feat-cta:hover,.feat-cta:focus-visible{background:#fff;color:#000;border-color:#fff}
 .feat-cta:hover svg{transform:translateX(4px)}
@@ -446,6 +475,7 @@ a:hover{color:#fff}
 
 
 /* mobile menu */.mnav{display:inline-flex;position:static}.mnav > summary{list-style:none;cursor:pointer;position:relative;z-index:9}.mnav > summary::-webkit-details-marker{display:none}.mnav:not([open]) .mnav-p{display:none}.mnav .mx{display:none}.mnav[open] .mo{display:none}.mnav[open] .mx{display:inline}.mnav-p{position:absolute;z-index:8;top:76px;left:0;right:0;padding:8px 20px 32px;background:#000;border-bottom:1px solid #262626;box-shadow:0 40px 80px rgba(0,0,0,.6)}.mnav-p ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.mnav-p li{border-top:1px solid #262626}.mnav-p a{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:28px;line-height:1.1;font-weight:300;letter-spacing:-.01em;text-transform:none;color:#8C8C8C}.mnav-p a[aria-current]{color:#fff}.tp .nav:has(.mnav[open]){z-index:30}.nav .lnk.off{color:#8C8C8C}.nav .lnk.off:hover{color:#fff}/* /mobile menu */
+/* tp-logo */.wm:has(.tp-logo){display:inline-flex;align-items:center;gap:16px}.wm .tp-logo{display:block;flex:none;height:24px;width:auto}.wm .wm-t{display:block;white-space:nowrap}@container tp (max-width:767px){.wm:has(.tp-logo){gap:12px}.wm .tp-logo{height:21px}}/* /tp-logo */
 </style></template>
 <template data-body>
 <div style="width: 100%; max-width: 100%">
@@ -457,7 +487,7 @@ a:hover{color:#fff}
       <a class="lnk" href="work.html" aria-current="page">Work</a>
       <a class="lnk off" href="about.html">About</a>
     </div>
-    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px">Thais Peixoto</a>
+    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></a>
     <div class="nav-r nv">
       <a class="lnk d-only off" href="contact.html">Contact</a>
       <details class="mnav"><summary class="nav-menu nv" aria-label="Open menu"><span class="mo">Menu</span><span class="mx">Close</span><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 2.5H19.5M0.5 9.5H19.5"></path></svg></summary><div class="mnav-p"><ul><li><a href="index.html">Home<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="work.html" aria-current="page">Work<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="about.html">About<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="contact.html">Contact<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li></ul></div></details>
@@ -470,7 +500,7 @@ a:hover{color:#fff}
   <h1 class="w-h"><span class="tl">Every project,</span><span class="tl" style="animation-delay: 140ms">one room</span><span class="tl" style="animation-delay: 280ms">at a time.</span></h1>
   <div class="w-side">
     <p class="bd">Branding, campaigns, social, motion and video. Each piece hangs with its client, its year and what I did on it.</p>
-    <p class="w-count"><span class="n">04</span><span class="mc">Projects on the walls</span></p>
+    <p class="w-count"><span class="n">06</span><span class="mc">Projects on the walls</span></p>
   </div>
 </header>
 
@@ -492,6 +522,20 @@ a:hover{color:#fff}
     </div>
   </li>
   <li class="feat" style="--o: -2.5s">
+    <div class="feat-bg" aria-hidden="true"><img src="assets/927e653b7d8a7095a3d5d391c1358a63.jpg" alt="" loading="lazy"></div>
+    <a class="feat-media" href="project-agua.html" tabindex="-1" aria-label="Studio Água, project photos">
+      <img class="fs" src="assets/927e653b7d8a7095a3d5d391c1358a63.jpg" alt="Florescer billboard on a sunlit wall: two models in blue and red embroidered dresses in a green field" loading="lazy" style="--d: 0s"><img class="fs" src="assets/6556c231e37382df09c6d671236b78f6.jpg" alt="Key visual: “allow yourself to bloom with Água” in a taupe serif on cream, ringed by collection photos" loading="lazy" style="--d: 4s"><img class="fs" src="assets/e2d144338ec95a99e0d55425a007ce04.jpg" alt="Collection opener: a black and white portrait with arms raised beside the florescer wordmark" loading="lazy" style="--d: 8s"><img class="fs" src="assets/1287d7e3c23826aadbb33e23bc4732de.jpg" alt="Lookbook spread for chapters 1 and 2, looks paired with product shots" loading="lazy" style="--d: 12s">
+      <span class="fs-bars" aria-hidden="true"><span style="--d: 0s"></span><span style="--d: 4s"></span><span style="--d: 8s"></span><span style="--d: 12s"></span></span>
+    </a>
+    <div class="feat-panel">
+      <h2 class="feat-t">Studio Água</h2>
+      <p class="feat-sub">Fashion collection, Brazil</p>
+      <p class="feat-txt">The key visual for Florescer, a collection about blooming, carried through campaign, social media, lookbook and out of home.</p>
+      <ul class="feat-tags" aria-label="Project type"><li>Key visual</li><li>Art direction</li><li>Social media</li></ul>
+      <a class="feat-cta nv" href="project-agua.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
+    </div>
+  </li>
+  <li class="feat" style="--o: -5.0s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/13acb3dea73bc286eaf6b3d9821690a2.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-lunar.html" tabindex="-1" aria-label="Lunar, project photos">
       <img class="fs" src="assets/13acb3dea73bc286eaf6b3d9821690a2.jpg" alt="Lunar key visual: a man in a green corduroy shirt on a white chair, a row of cream moons across the wall" loading="lazy" style="--d: 0s"><img class="fs" src="assets/2a8c957dc0751e30802190c0fac5a793.jpg" alt="Lunar campaign: a woman in a beige jacket skating down a concrete bowl" loading="lazy" style="--d: 4s"><img class="fs" src="assets/5b5eb615afe9b11b78f30d5717d3981b.jpg" alt="Lunar billboard on a white building: two women with skateboards under a blue sky" loading="lazy" style="--d: 8s"><img class="fs" src="assets/2f8da26b9214e1a0f88e30ca62c23a59.jpg" alt="Lunar campaign: two women in knit dresses on plaster steps" loading="lazy" style="--d: 12s">
@@ -505,7 +549,7 @@ a:hover{color:#fff}
       <a class="feat-cta nv" href="project-lunar.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
-  <li class="feat" style="--o: -5.0s">
+  <li class="feat" style="--o: -7.5s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/82340783351b9b3f9bfd27a38dcda8f8.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-savi.html" tabindex="-1" aria-label="Savi, project photos">
       <img class="fs" src="assets/2110fa521bb071cccb8112d9bcb912ef.jpg" alt="Savi key visual: three crew members in silhouette against a blinding stage light, “We help shape the story.”" loading="lazy" style="--d: 0s"><img class="fs" src="assets/82340783351b9b3f9bfd27a38dcda8f8.jpg" alt="Savi key visual: “We create stories that live beyond the screen” over bands of coral and midnight-blue light" loading="lazy" style="--d: 4s"><img class="fs" src="assets/bdee30098a0e832a9d183df53f91418c.jpg" alt="Savi billboard on a concrete wall: “Integration is invisible.”" loading="lazy" style="--d: 8s"><img class="fs" src="assets/fcd8dd2bb68cabfbebe2247f5b4cb95a.jpg" alt="Savi moodboard: sculpted letter S, stage-lit dinner, the logo on coral and the Watch typeface" loading="lazy" style="--d: 12s">
@@ -519,7 +563,7 @@ a:hover{color:#fff}
       <a class="feat-cta nv" href="project-savi.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
-  <li class="feat" style="--o: -7.5s">
+  <li class="feat" style="--o: -10.0s">
     <div class="feat-bg" aria-hidden="true"><img src="assets/5d977b4b8af68067a8b549e3f1de12d8.jpg" alt="" loading="lazy"></div>
     <a class="feat-media" href="project-ads.html" tabindex="-1" aria-label="Ads 2025, project photos">
       <img class="fs" src="assets/5e436e4c9bec82f4ae779196dc9fd7c1.jpg" alt="Superglamourous ads: Tangerine 16 Guanto loafers on a rug and suede loafers on a rock at sea" loading="lazy" style="--d: 0s"><img class="fs" src="assets/5d977b4b8af68067a8b549e3f1de12d8.jpg" alt="Blossom Essentials ads: a close-up portrait and the skincare range" loading="lazy" style="--d: 4s"><img class="fs" src="assets/a829c7b04c0487b04928337dbfbdbb87.jpg" alt="Sistaco ads: lavender nail elixir and ruby metallic nail powder" loading="lazy" style="--d: 8s"><img class="fs" src="assets/bab1c782752eb0d5206023df1774b3e7.jpg" alt="Autumn ads: the vitamin dispenser and a woman holding a capsule" loading="lazy" style="--d: 12s">
@@ -531,6 +575,20 @@ a:hover{color:#fff}
       <p class="feat-txt">Fashion, skincare, beauty and wellness ads, all made by hand while AI was still taking its first steps. Every one of them performed.</p>
       <ul class="feat-tags" aria-label="Project type"><li>Paid social</li><li>Art direction</li><li>Retouching</li><li>AI</li></ul>
       <a class="feat-cta nv" href="project-ads.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
+    </div>
+  </li>
+  <li class="feat" style="--o: -12.5s">
+    <div class="feat-bg" aria-hidden="true"><img src="assets/f9b3b56b336075313ed9a2dc87dae721.jpg" alt="" loading="lazy"></div>
+    <a class="feat-media" href="project-milros.html" tabindex="-1" aria-label="Milros, project photos">
+      <img class="fs" src="assets/f9b3b56b336075313ed9a2dc87dae721.jpg" alt="Milros pitch deck cover: Strategic Partnership Proposal beside a woman in profile wearing gold" loading="lazy" style="--d: 0s"><img class="fs" src="assets/0c931e629456e7b91f27a8604d5e3900.jpg" alt="Milros slide: why Milros is the ideal partner, beside a portrait with a large gold hoop" loading="lazy" style="--d: 4s"><img class="fs" src="assets/dc45797347f01c977fa0d3541ad0aa59.jpg" alt="Milros slide: customer experience in four numbered black cards" loading="lazy" style="--d: 8s"><img class="fs" src="assets/576020b5f0b5c5b709b11b4b3743d4da.jpg" alt="Milros slide: operations on black beside hands with gold rings on a beige blazer" loading="lazy" style="--d: 12s">
+      <span class="fs-bars" aria-hidden="true"><span style="--d: 0s"></span><span style="--d: 4s"></span><span style="--d: 8s"></span><span style="--d: 12s"></span></span>
+    </a>
+    <div class="feat-panel">
+      <h2 class="feat-t">Milros</h2>
+      <p class="feat-sub">Fine gold jewelry, Italy &amp; U.S.</p>
+      <p class="feat-txt">A partnership pitch deck for an Italian fine jewelry maker. Its layout system became the template for pitches across the agency.</p>
+      <ul class="feat-tags" aria-label="Project type"><li>Pitch deck</li><li>Presentation design</li><li>Art direction</li></ul>
+      <a class="feat-cta nv" href="project-milros.html">View project<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a>
     </div>
   </li>
   </ul>
@@ -562,7 +620,7 @@ a:hover{color:#fff}
 </section>
 
 <footer class="foot g">
-  <p class="wm">Thais Peixoto</p>
+  <p class="wm"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></p>
   <p class="mc">São Paulo — Brazil</p>
   <p class="mc">© 2026</p>
 </footer>

@@ -95,6 +95,8 @@ a:hover{color:#fff}
 
 
 /* mobile menu */.mnav{display:inline-flex;position:static}.mnav > summary{list-style:none;cursor:pointer;position:relative;z-index:9}.mnav > summary::-webkit-details-marker{display:none}.mnav:not([open]) .mnav-p{display:none}.mnav .mx{display:none}.mnav[open] .mo{display:none}.mnav[open] .mx{display:inline}.mnav-p{position:absolute;z-index:8;top:76px;left:0;right:0;padding:8px 20px 32px;background:#000;border-bottom:1px solid #262626;box-shadow:0 40px 80px rgba(0,0,0,.6)}.mnav-p ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.mnav-p li{border-top:1px solid #262626}.mnav-p a{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:28px;line-height:1.1;font-weight:300;letter-spacing:-.01em;text-transform:none;color:#8C8C8C}.mnav-p a[aria-current]{color:#fff}.tp .nav:has(.mnav[open]){z-index:30}.nav .lnk.off{color:#8C8C8C}.nav .lnk.off:hover{color:#fff}/* /mobile menu */
+/* brief form */.f-act{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.f-err{font-size:14px;line-height:1.5;color:#F2B8B5}.f-err a{color:#fff;text-decoration:underline;text-underline-offset:3px}.btn[disabled]{opacity:.6;cursor:progress}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}/* /brief form */
+/* tp-logo */.wm:has(.tp-logo){display:inline-flex;align-items:center;gap:16px}.wm .tp-logo{display:block;flex:none;height:24px;width:auto}.wm .wm-t{display:block;white-space:nowrap}@container tp (max-width:767px){.wm:has(.tp-logo){gap:12px}.wm .tp-logo{height:21px}}/* /tp-logo */
 </style></template>
 <template data-body>
 <div class="tp">
@@ -103,7 +105,7 @@ a:hover{color:#fff}
 <header class="hero">
   <nav class="nav" aria-label="Main">
     <div class="nav-l nv"><a class="lnk off" href="index.html">Home</a><a class="lnk off" href="work.html">Work</a><a class="lnk off" href="about.html">About</a></div>
-    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px">Thais Peixoto</a>
+    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></a>
     <div class="nav-r nv"><a class="lnk" href="contact.html" aria-current="page">Contact</a></div>
   </nav>
 
@@ -163,8 +165,9 @@ a:hover{color:#fff}
             <sc-for list="{{types}}" as="t" hint-placeholder-count="6"><button class="{{t.cls}}" type="button" aria-pressed="{{t.on}}" onClick="{{t.pick}}"><span class="nv">{{t.label}}</span></button></sc-for>
           </div>
         </fieldset>
+        <input class="hp" id="ca-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="f"><label class="mc" for="ca-msg">Message</label><textarea id="ca-msg" rows="3" placeholder="What are you making, and by when?"></textarea></div>
-        <div><button class="btn nv" type="button" onClick="{{send}}">Send brief</button></div>
+        <div class="f-act"><button class="btn nv" type="button" onClick="{{send}}" disabled="{{sending}}">{{sendLabel}}</button><sc-if value="{{err}}" hint-placeholder-val="{{ false }}"><p class="f-err" role="alert">{{err}}<sc-if value="{{errLink}}" hint-placeholder-val="{{ false }}"> <a href="mailto:thaispeixoto.rt@gmail.com">thaispeixoto.rt@gmail.com</a></sc-if></p></sc-if></div>
       </div>
     </sc-if>
     <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
@@ -187,7 +190,7 @@ a:hover{color:#fff}
 </section>
 
 <footer class="g" style="background: #0A0A0A; border-top: 1px solid #262626; padding-block: 36px; align-items: center">
-  <p class="wm" style="grid-column: 1 / 5">Thais Peixoto</p>
+  <p class="wm" style="grid-column: 1 / 5"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></p>
   <p class="mc" style="grid-column: 5 / 9; text-align: center">São Paulo — Brazil</p>
   <p class="mc" style="grid-column: 9 / 13; text-align: right">© 2026</p>
 </footer>
@@ -231,8 +234,27 @@ class Component extends DCLogic {
       notCopied: !st.copied,
       sent: !!st.sent,
       notSent: !st.sent,
-      send: () => this.setState({ sent: true }),
-      reset: () => this.setState({ sent: false }),
+      sending: !!st.sending,
+      sendLabel: st.sending ? 'Sending…' : 'Send brief',
+      err: st.err || '',
+      errLink: !!st.errLink,
+      send: () => {
+        if (st.sending) return;
+        const v = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        const name = v('ca-name'), email = v('ca-mail'), company = v('ca-co'), message = v('ca-msg');
+        if (v('ca-hp')) { this.setState({ sent: true }); return; }
+        if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) { this.setState({ errLink: false, err: 'Please add your name, a valid email and a short message.' }); return; }
+        this.setState({ sending: true, err: '', errLink: false });
+        fetch('https://formsubmit.co/ajax/thaispeixoto.rt@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name: name, email: email, company: company, project_type: sel, message: message,
+            _subject: 'New brief from your portfolio: ' + name, _template: 'table', _replyto: email })
+        }).then((r) => r.json().then((d) => ({ ok: r.ok, d: d })))
+          .then((x) => { if (x.ok && String(x.d.success) === 'true') this.setState({ sending: false, sent: true, err: '' }); else throw new Error('send'); })
+          .catch(() => this.setState({ sending: false, errLink: true, err: 'Something went wrong. Please email me directly at' }));
+      },
+      reset: () => this.setState({ sent: false, err: '' }),
       copy: () => {
         try { if (navigator.clipboard) navigator.clipboard.writeText('thaispeixoto.rt@gmail.com'); } catch (e) {}
         this.setState({ copied: true });
@@ -310,13 +332,15 @@ a:hover{color:#fff}
 
 
 /* mobile menu */.mnav{display:inline-flex;position:static}.mnav > summary{list-style:none;cursor:pointer;position:relative;z-index:9}.mnav > summary::-webkit-details-marker{display:none}.mnav:not([open]) .mnav-p{display:none}.mnav .mx{display:none}.mnav[open] .mo{display:none}.mnav[open] .mx{display:inline}.mnav-p{position:absolute;z-index:8;top:76px;left:0;right:0;padding:8px 20px 32px;background:#000;border-bottom:1px solid #262626;box-shadow:0 40px 80px rgba(0,0,0,.6)}.mnav-p ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.mnav-p li{border-top:1px solid #262626}.mnav-p a{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:28px;line-height:1.1;font-weight:300;letter-spacing:-.01em;text-transform:none;color:#8C8C8C}.mnav-p a[aria-current]{color:#fff}.tp .nav:has(.mnav[open]){z-index:30}.nav .lnk.off{color:#8C8C8C}.nav .lnk.off:hover{color:#fff}/* /mobile menu */
+/* brief form */.f-act{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.f-err{font-size:14px;line-height:1.5;color:#F2B8B5}.f-err a{color:#fff;text-decoration:underline;text-underline-offset:3px}.btn[disabled]{opacity:.6;cursor:progress}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}/* /brief form */
+/* tp-logo */.wm:has(.tp-logo){display:inline-flex;align-items:center;gap:16px}.wm .tp-logo{display:block;flex:none;height:24px;width:auto}.wm .wm-t{display:block;white-space:nowrap}@container tp (max-width:767px){.wm:has(.tp-logo){gap:12px}.wm .tp-logo{height:21px}}/* /tp-logo */
 </style></template>
 <template data-body>
 <div class="tp">
 
 <header class="hero" style="height: 718px">
   <nav class="nav" aria-label="Main">
-    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px">Thais Peixoto</a>
+    <a class="wm" href="index.html" aria-label="Thais Peixoto, home" style="display: inline-flex; align-items: center; min-height: 44px"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></a>
     <div style="display: flex; align-items: center; gap: 20px"><details class="mnav"><summary class="menu nv" aria-label="Open menu"><span class="mo">Menu</span><span class="mx">Close</span><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 2.5H19.5M0.5 9.5H19.5"></path></svg></summary><div class="mnav-p"><ul><li><a href="index.html">Home<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="work.html">Work<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="about.html">About<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li><li><a href="contact.html" aria-current="page">Contact<svg width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" aria-hidden="true"><path d="M0.5 5H20.5M16 0.5L20.5 5L16 9.5"></path></svg></a></li></ul></div></details></div>
   </nav>
   <div class="hero-copy">
@@ -366,8 +390,9 @@ a:hover{color:#fff}
         <legend class="mc">Type of project</legend>
         <div class="opts"><sc-for list="{{types}}" as="t" hint-placeholder-count="6"><button class="{{t.cls}}" type="button" aria-pressed="{{t.on}}" onClick="{{t.pick}}"><span class="nv">{{t.label}}</span></button></sc-for></div>
       </fieldset>
-      <div class="f"><label class="mc" for="cam-msg">Message</label><textarea id="cam-msg" rows="3" placeholder="What are you making, and by when?"></textarea></div>
-      <div><button class="btn nv" type="button" onClick="{{send}}" style="width: 100%">Send brief</button></div>
+      <input class="hp" id="cam-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="f"><label class="mc" for="cam-msg">Message</label><textarea id="cam-msg" rows="3" placeholder="What are you making, and by when?"></textarea></div>
+      <div class="f-act"><button class="btn nv" type="button" onClick="{{send}}" disabled="{{sending}}" style="width: 100%">{{sendLabel}}</button><sc-if value="{{err}}" hint-placeholder-val="{{ false }}"><p class="f-err" role="alert">{{err}}<sc-if value="{{errLink}}" hint-placeholder-val="{{ false }}"> <a href="mailto:thaispeixoto.rt@gmail.com">thaispeixoto.rt@gmail.com</a></sc-if></p></sc-if></div>
     </div>
   </sc-if>
   <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
@@ -386,7 +411,7 @@ a:hover{color:#fff}
 </section>
 
 <footer class="px" style="background: #0A0A0A; border-top: 1px solid #262626; padding-block: 28px; display: flex; flex-direction: column; gap: 8px">
-  <p class="wm">Thais Peixoto</p>
+  <p class="wm"><svg class="tp-logo" viewBox="0 0 245.1 120" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M60 0 C102.98 0 120 17.02 120 60 C120 102.98 102.98 120 60 120 C17.02 120 0 102.98 0 60 C0 17.02 17.02 0 60 0Z M60 2.58A46.21 46.21 0 0 0 30.06 30.06A46.21 46.21 0 0 1 60 28.79A46.21 46.21 0 0 1 89.94 30.06A46.21 46.21 0 0 0 60 2.58Z M117.42 60A46.21 46.21 0 0 0 89.94 30.06A46.21 46.21 0 0 1 91.21 60A46.21 46.21 0 0 1 89.94 89.94A46.21 46.21 0 0 0 117.42 60Z M60 117.42A46.21 46.21 0 0 0 89.94 89.94A46.21 46.21 0 0 1 60 91.21A46.21 46.21 0 0 1 30.06 89.94A46.21 46.21 0 0 0 60 117.42Z M2.58 60A46.21 46.21 0 0 0 30.06 89.94A46.21 46.21 0 0 1 28.79 60A46.21 46.21 0 0 1 30.06 30.06A46.21 46.21 0 0 0 2.58 60Z M60 28.79A46.21 46.21 0 0 0 28.79 60A46.21 46.21 0 0 0 60 91.21A46.21 46.21 0 0 0 91.21 60A46.21 46.21 0 0 0 60 28.79Z"/><path d="M168.46 17.33a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM211.12 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM198.63 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM168.46 102.67a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 90.17a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM125.79 60a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0ZM138.29 29.83a16.99 16.99 0 1 0 33.98 0a16.99 16.99 0 1 0 -33.98 0Z"/></svg><span class="wm-t">Thais Peixoto</span></p>
   <p class="mc">São Paulo — Brazil · © 2026</p>
 </footer>
 
@@ -415,8 +440,27 @@ class Component extends DCLogic {
     return {
       time: time, hm: hm, ss: ss, day: day, types: types,
       sent: !!st.sent, notSent: !st.sent,
-      send: () => this.setState({ sent: true }),
-      reset: () => this.setState({ sent: false })
+      sending: !!st.sending,
+      sendLabel: st.sending ? 'Sending…' : 'Send brief',
+      err: st.err || '',
+      errLink: !!st.errLink,
+      send: () => {
+        if (st.sending) return;
+        const v = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        const name = v('cam-name'), email = v('cam-mail'), company = v('cam-co'), message = v('cam-msg');
+        if (v('cam-hp')) { this.setState({ sent: true }); return; }
+        if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) { this.setState({ errLink: false, err: 'Please add your name, a valid email and a short message.' }); return; }
+        this.setState({ sending: true, err: '', errLink: false });
+        fetch('https://formsubmit.co/ajax/thaispeixoto.rt@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name: name, email: email, company: company, project_type: sel, message: message,
+            _subject: 'New brief from your portfolio: ' + name, _template: 'table', _replyto: email })
+        }).then((r) => r.json().then((d) => ({ ok: r.ok, d: d })))
+          .then((x) => { if (x.ok && String(x.d.success) === 'true') this.setState({ sending: false, sent: true, err: '' }); else throw new Error('send'); })
+          .catch(() => this.setState({ sending: false, errLink: true, err: 'Something went wrong. Please email me directly at' }));
+      },
+      reset: () => this.setState({ sent: false, err: '' })
     };
   }
 }

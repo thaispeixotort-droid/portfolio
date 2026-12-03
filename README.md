@@ -17,6 +17,8 @@ Branding, campaigns, social, motion and art direction.
 | Lunar | `project-lunar.html` |
 | Savi | `project-savi.html` |
 | Ads 2025 | `project-ads.html` |
+| Studio Água | `project-agua.html` |
+| Milros | `project-milros.html` |
 
 - `assets/` holds the images, videos and fonts.
 - `js/dc-lite.js` is a small runtime with no dependencies. It renders each page's desktop or mobile layout (the phone layout applies up to 480 px wide) and runs its interactions.
