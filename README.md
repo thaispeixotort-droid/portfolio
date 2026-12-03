@@ -19,7 +19,7 @@ Branding, campaigns, social, motion and art direction.
 | Ads 2025 | `project-ads.html` |
 
 - `assets/` holds the images, videos and fonts.
-- `js/dc-lite.js` is a small runtime with no dependencies. It renders each page's desktop or mobile layout (the breakpoint is 768 px) and runs its interactions.
+- `js/dc-lite.js` is a small runtime with no dependencies. It renders each page's desktop or mobile layout (the phone layout applies up to 480 px wide) and runs its interactions.
 
 Each page holds both of its layouts as `<template data-variant="desktop|mobile">` blocks. Each block has its own styles (`data-head`), markup (`data-body`) and logic (`data-logic`).
 

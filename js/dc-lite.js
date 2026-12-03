@@ -267,7 +267,7 @@
     var app = document.getElementById('app');
     var desk = document.querySelector('template[data-variant="desktop"]');
     var mob = document.querySelector('template[data-variant="mobile"]');
-    var mq = window.matchMedia('(max-width: 767px)');
+    var mq = window.matchMedia('(max-width: 480px)');
     var host = null, current = null;
     function pick() {
       var want = mq.matches && mob ? mob : desk;
